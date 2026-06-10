@@ -1,0 +1,237 @@
+# =========================
+
+# Python
+
+# =========================
+
+**pycache**/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+
+.venv/
+venv/
+env/
+ENV/
+
+# Build / packaging
+
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Installer logs
+
+pip-log.txt
+pip-delete-this-directory.txt
+
+# =========================
+
+# Environment variables
+
+# =========================
+
+.env
+.env.local
+.env.*.local
+
+# Keep example env file
+
+!.env.example
+
+# =========================
+
+# IDE / Editor
+
+# =========================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# =========================
+
+# Logs
+
+# =========================
+
+logs/
+*.log
+debug.log
+error.log
+request.log
+response.log
+
+# =========================
+
+# FastAPI / Uvicorn
+
+# =========================
+
+*.pid
+uvicorn.log
+
+# =========================
+
+# Testing / Coverage
+
+# =========================
+
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.cache/
+
+# =========================
+
+# Type checking / Linting
+
+# =========================
+
+.mypy_cache/
+.pyright/
+.ruff_cache/
+
+# =========================
+
+# Jupyter Notebook
+
+# =========================
+
+.ipynb_checkpoints/
+
+# =========================
+
+# Local documents for RAG
+
+# =========================
+
+data/raw/*
+data/processed/*
+data/chunks/*
+data/uploads/*
+data/tmp/*
+
+# Keep folder structure
+
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/chunks/.gitkeep
+!data/uploads/.gitkeep
+!data/tmp/.gitkeep
+
+# =========================
+
+# Vector Database / Qdrant
+
+# =========================
+
+qdrant_storage/
+qdrant_data/
+storage/
+snapshots/
+
+# If using local mounted Qdrant volume
+
+/qdrant/storage/
+
+# =========================
+
+# Embedding / Model Cache
+
+# =========================
+
+models/
+model_cache/
+embedding_cache/
+sentence_transformers/
+.cache/huggingface/
+.cache/torch/
+.cache/sentence_transformers/
+
+# Hugging Face local cache
+
+huggingface/
+hf_cache/
+
+# =========================
+
+# Ollama / Local LLM
+
+# =========================
+
+.ollama/
+ollama/
+llama.cpp/
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# =========================
+
+# Database files
+
+# =========================
+
+*.sqlite
+*.sqlite3
+*.db
+
+# =========================
+
+# Docker
+
+# =========================
+
+docker-compose.override.yml
+
+# =========================
+
+# OS generated files
+
+# =========================
+
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# =========================
+
+# Temporary files
+
+# =========================
+
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# =========================
+
+# Project-specific generated files
+
+# =========================
+
+*.reindex
+ingestion_report.json
+retrieval_eval_report.json
+benchmark_report.json
